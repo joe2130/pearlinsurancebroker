@@ -19,7 +19,7 @@ export default function LeadershipPage() {
         accent="protects your interests."
         lead="Our leadership brings together decades of experience across general insurance underwriting, claims management, loss adjusting, liability insurance and financial advisory."
         crumbs={[{ label: "About Us", href: "/about-us/" }, { label: "Leadership" }]}
-        image="/images/photos/about-consult.webp"
+        image="/images/photos/about-advisors.webp"
         focus="60% 35%"
       />
       <section className="section leaders">

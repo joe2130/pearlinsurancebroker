@@ -62,6 +62,8 @@ const paths = {
   check: <path d="m5 12.5 4.5 4.5L19 7.5" />,
   menu: <path d="M3.5 7h17M3.5 12h17M3.5 17h11" />,
   close: <path d="M6 6l12 12M18 6 6 18" />,
+  chat: <><path d="M4.5 18.8V6.5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v8.3a2 2 0 0 1-2 2H8.3l-3.8 2Z" /><path d="M8.5 9.3h7M8.5 12.3h4.5" /></>,
+  send: <path d="M4 12 20 4.5l-4 15-4.5-6L4 12Zm7.5 1.5L20 4.5" />,
   alert: <><circle cx="12" cy="12" r="9" /><path d="M12 7.5v5.5M12 16.3v.2" /></>,
   facebook: <path d="M14 8h2.5V4.5H14A3.5 3.5 0 0 0 10.5 8v2.5H8V14h2.5v6.5H14V14h2.5l.5-3.5h-3V8.5c0-.3.2-.5.5-.5Z" />,
   instagram: <><rect x="3.5" y="3.5" width="17" height="17" rx="5" /><circle cx="12" cy="12" r="4" /><path d="M17 7h.01" /></>,

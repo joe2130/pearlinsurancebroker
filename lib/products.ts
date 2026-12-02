@@ -74,7 +74,7 @@ export const productGroups: ProductGroup[] = [
     segment: "corporate",
     name: "Employee Benefits",
     summary: "Group health and accident programmes that look after your people — and help you attract and retain them.",
-    image: "/images/photos/corp-benefits.webp",
+    image: "/images/photos/corp-benefits-team.webp",
     icon: "people",
   },
   {
@@ -82,7 +82,7 @@ export const productGroups: ProductGroup[] = [
     segment: "corporate",
     name: "Life Insurance",
     summary: "Group term life and gratuity solutions that provide financial security for employees and their families.",
-    image: "/images/photos/corp-life.webp",
+    image: "/images/photos/corp-life-team.webp",
     icon: "heart-shield",
   },
   {
@@ -181,7 +181,7 @@ export const retailImages: Partial<Record<string, string>> = {
   "motor-insurance": "/images/photos/retail-motor.webp",
   "travel-insurance": "/images/photos/retail-travel.webp",
   "home-insurance": "/images/photos/retail-home.webp",
-  "individual-term-life-insurance": "/images/photos/retail-life.webp",
+  "individual-term-life-insurance": "/images/photos/retail-life-advisor.webp",
 };
 
 export const productHref = (slug: string) => `/services/${slug}/`;

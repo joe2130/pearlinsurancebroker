@@ -24,8 +24,8 @@ export default function RetailPage() {
         accent="your family and your home."
         lead="Health, life, motor, travel and home insurance — with honest guidance on the cover that fits your life stage and budget."
         crumbs={[{ label: "Insurance Solutions", href: "/insurance-solutions/" }, { label: "Retail" }]}
-        image="/images/photos/banner-family.webp"
-        focus="50% 60%"
+        image="/images/photos/banner-family-india.webp"
+        focus="50% 40%"
       >
         <ButtonLink href={enquireHref("Health Insurance")} variant="coral">
           Talk to an Advisor

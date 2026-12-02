@@ -6,7 +6,6 @@ import { WhyPearl } from "@/components/home/WhyPearl";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { ButtonLink } from "@/components/ui/Button";
 import { Icon, type IconName } from "@/components/ui/Icon";
-import { Rings } from "@/components/ui/Rings";
 import { leaders } from "@/lib/content";
 import { site } from "@/lib/site";
 import { pageMeta } from "@/lib/seo";
@@ -45,43 +44,56 @@ export default function AboutPage() {
         focus="50% 40%"
       />
 
-      <section className="section story">
+      <section className="section story" aria-labelledby="story-title">
         <div className="container story__grid">
-          <div className="story__media" aria-hidden="true">
-            <Rings className="story__rings" count={7} />
-            <div className="story__img" data-reveal="scale">
-              <Image src="/images/photos/about-consult.webp" alt="" fill sizes="(max-width: 900px) 100vw, 520px" />
-            </div>
-          </div>
           <div className="story__content">
             <p className="eyebrow" data-reveal>
               Who we are
             </p>
-            <h2 className="h2" data-reveal>
-              Two decades of adding value to every risk exposure.
+            <h2 id="story-title" className="h2 story__title" data-reveal>
+              Two decades of adding value to <span className="text-teal">every risk exposure.</span>
             </h2>
-            <div className="prose prose--plain" data-reveal>
+            <p className="story__lede" data-reveal>
+              A direct insurance broker providing General and Life insurance and risk management solutions to corporate and retail clients across North India.
+            </p>
+            <div className="story__body" data-reveal>
               <p>
-                Pearl Insurance Broker was incorporated in {site.foundingYear}, headquartered in Jaipur with a branch office in Delhi, and is predominantly present
-                across North India. We are a Direct Insurance Broking entity providing General and Life insurance services and risk management solutions to
-                clients in the corporate and retail segments.
+                Incorporated in {site.foundingYear} and headquartered in Jaipur with a branch office in New Delhi, Pearl has grown from strength to strength,
+                building a prominent name in the insurance industry.
               </p>
               <p>
-                Since then, Pearl has grown from strength to strength — building a prominent name in the insurance industry. We assure all our stakeholders that we
-                add value to their programmes from every risk-exposure perspective.
-              </p>
-              <p>
-                We empower our clients by accelerating change and leveraging technology to deliver superior solutions consistently. Our commitment is to drive
-                innovation and ensure our clients are always ahead in managing risks effectively. Together with our team, we navigate the complexities of the
-                modern world to achieve remarkable outcomes.
+                We empower clients by accelerating change and leveraging technology to deliver superior solutions consistently, so they stay ahead in managing
+                risk effectively.
               </p>
             </div>
-            <dl className="facts" data-reveal>
+            <ul className="story__points" data-reveal>
+              <li>
+                <Icon name="check" /> Advice on the value at risk, not just the premium
+              </li>
+              <li>
+                <Icon name="check" /> Corporate and retail clients across North India
+              </li>
+              <li>
+                <Icon name="check" /> Support from placement through to claims
+              </li>
+            </ul>
+          </div>
+
+          <div className="story__media">
+            <div className="story__img" data-reveal="scale">
+              <Image src="/images/photos/about-team.webp" alt="" fill sizes="(max-width: 900px) 100vw, 600px" />
+              <span className="story__since" aria-hidden="true">
+                <small>Since</small>
+                {site.foundingYear}
+              </span>
+            </div>
+            <dl className="story__facts" data-reveal style={{ "--reveal-delay": 200 } as React.CSSProperties}>
               {facts.map((f) => (
                 <div key={f.label}>
-                  <dt>
-                    <Icon name={f.icon} /> {f.label}
-                  </dt>
+                  <span className="story__fact-icon" aria-hidden="true">
+                    <Icon name={f.icon} />
+                  </span>
+                  <dt>{f.label}</dt>
                   <dd>{f.value}</dd>
                 </div>
               ))}

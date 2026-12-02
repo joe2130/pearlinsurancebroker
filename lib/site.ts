@@ -20,6 +20,8 @@ export const site = {
   contact: {
     phoneDisplay: "+91 81781 57638",
     phoneHref: "tel:+918178157638",
+    /** WhatsApp number in international format, digits only (used for wa.me links) */
+    whatsappNumber: "918178157638",
     whatsappHref:
       "https://wa.me/918178157638?text=" +
       encodeURIComponent("Hello Pearl Insurance Broker, I would like to enquire about your insurance services."),

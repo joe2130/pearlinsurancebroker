@@ -22,8 +22,8 @@ export default function ContactPage() {
         accent="your protection."
         lead="Have a question or need assistance? We're committed to providing you with the best service — contact us for personalised insurance advice."
         crumbs={[{ label: "Contact" }]}
-        image="/images/photos/banner-trust.webp"
-        focus="50% 55%"
+        image="/images/photos/banner-handshake.webp"
+        focus="60% 30%"
       />
       <section className="section contact">
         <div className="container contact__grid">

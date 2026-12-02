@@ -120,7 +120,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   ];
   const related = productsInGroup(product.group).filter((p) => p.slug !== slug).slice(0, 3);
   const blocks = structure(page.blocks);
-  const image = retailImages[slug] ?? (isRetail ? "/images/photos/banner-family.webp" : group.image);
+  const image = retailImages[slug] ?? (isRetail ? "/images/photos/banner-family-india.webp" : group.image);
 
   return (
     <>

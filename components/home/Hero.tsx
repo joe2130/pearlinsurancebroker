@@ -14,8 +14,8 @@ const slides: HeroSlide[] = [
     eyebrow: `Insurance broking & risk management · Since ${site.foundingYear}`,
     title: ["Protection That Goes", { text: "Beyond", className: "hero-slide__accent" }, "Insurance."],
     text: "At Pearl Insurance Broker, we go beyond policies to deliver comprehensive insurance solutions and risk management strategies tailored to your needs.",
-    image: "/images/photos/banner-trust.webp",
-    focus: "50% 55%",
+    image: "/images/photos/banner-handshake.webp",
+    focus: "60% 30%",
     cta: { label: "Explore Our Solutions", href: "#solutions" },
     secondary: {
       label: "Talk to an Expert",
@@ -47,8 +47,8 @@ const slides: HeroSlide[] = [
     eyebrow: "Health, life & motor insurance",
     title: ["Protection for", { text: "your family,", className: "hero-slide__accent" }, "home and journeys."],
     text: "Personal protection for you, your family, your home and your journeys.",
-    image: "/images/photos/banner-family.webp",
-    focus: "50% 60%",
+    image: "/images/photos/banner-family-india.webp",
+    focus: "50% 40%",
     cta: { label: "Explore Retail Insurance", href: "/insurance-solutions/retail/" },
   },
   {

@@ -10,7 +10,7 @@ export interface Crumb {
   href?: string;
 }
 
-const DEFAULT_IMAGE = "/images/photos/banner-trust.webp";
+const DEFAULT_IMAGE = "/images/photos/banner-handshake.webp";
 
 /**
  * Inner-page hero: a single photo banner styled like the homepage hero slides

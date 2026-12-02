@@ -19,7 +19,7 @@ export const mainNav = [
 export const industries = [
   { name: "Manufacturing", image: "ind-manufacturing", text: "Plant, machinery, stock and workforce exposures across the production cycle." },
   { name: "Hospitality", image: "ind-hospitality", text: "Property, guest liability and business-interruption risks for hotels and resorts." },
-  { name: "Software & Technology", image: "ind-software", text: "Cyber, professional indemnity and employee-benefit needs of technology businesses." },
+  { name: "Software & Technology", image: "ind-software-office", text: "Cyber, professional indemnity and employee-benefit needs of technology businesses." },
   { name: "Energy / Power", image: "ind-energy", text: "High-value assets and complex project risks across generation and distribution." },
   { name: "Housing Society", image: "ind-housing", text: "Building, common-area and liability cover for residential communities." },
   { name: "Pharmaceutical", image: "ind-pharma", text: "Product liability, stock, transit and hazardous-substance exposures." },
@@ -234,7 +234,7 @@ export const insights: Insight[] = [
     category: "Employee Benefits",
     title: "[Placeholder] Designing a group health programme your team will value",
     excerpt: "Article to be supplied by Pearl. Suggested angle: sum insured, family definitions, OPD and wellness benefits.",
-    image: "/images/photos/insight-4.webp",
+    image: "/images/photos/insight-office-1.webp",
     status: "placeholder",
   },
   {
@@ -262,7 +262,7 @@ export const insights: Insight[] = [
     category: "Insurance Insights",
     title: "[Placeholder] Understanding your policy schedule, line by line",
     excerpt: "Article to be supplied by Pearl. Suggested angle: sum insured, deductibles, endorsements and exclusions explained.",
-    image: "/images/photos/insight-5.webp",
+    image: "/images/photos/insight-office-2.webp",
     status: "placeholder",
   },
 ];
